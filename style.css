@@ -1,0 +1,104 @@
+body {
+    background-color:rebeccapurple ;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+button {
+  margin: 10px;
+  padding: 10px 15px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#message {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #333;
+    min-height: 24px;
+    font-weight: bold;
+    color: white;
+    text-shadow: 1px 1px 2px black;
+    font-size: 24px;
+}
+#countdown {
+  margin-top: 20px;
+  font-size: 24px;
+  color: #333;
+    min-height: 30px;
+    font-weight: bold;
+    color: white;
+    text-shadow: 1px 1px 2px black;
+}
+#stopwatch {
+  margin-top: 20px;
+  font-size: 24px;
+  color: #333;
+    min-height: 30px;
+    font-weight: bold;
+    color: white;
+    text-shadow: 1px 1px 2px black;
+}
+#timer-controls, #stopwatch-controls {
+  margin-top: 10px;
+}
+button {
+  background-color: #4CAF50; /* Green */
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  transition-duration: 0.4s;
+  cursor: pointer;
+}
+button:hover {
+  background-color: white;
+  color: black;
+  border: 2px solid #4CAF50;
+}
+button:disabled {
+  background-color: grey;
+  cursor: not-allowed;
+}
+#countdown, #stopwatch {
+  font-family: 'Courier New', Courier, monospace;
+}
+#timer-controls button, #stopwatch-controls button {
+  width: 80px;
+}
+#timer-controls button {
+  width: 100px;
+}
+#stopwatch-controls button {
+  width: 80px;
+}
+#countdown-input {
+  width: 60px;
+  padding: 5px;
+  font-size: 16px;
+  text-align: center;
+}
+#countdown-input:disabled {
+  background-color: #ddd;
+  cursor: not-allowed;
+}
+#countdown-input::placeholder {
+  color: #aaa;
+}
+#message {
+  min-height: 30px;
+}
+#countdown {
+  min-height: 30px;
+}
+#stopwatch {
+  min-height: 30px;
+}
+#timer-controls, #stopwatch-controls {
+  margin-top: 15px;
+}
