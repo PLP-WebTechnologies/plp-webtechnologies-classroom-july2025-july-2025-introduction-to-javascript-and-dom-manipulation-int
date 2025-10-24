@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Fundamentals Assignment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>JavaScript Fundamentals Assignment</h1>
+            <p class="subtitle">Mastering Variables, Functions, Loops, and DOM Manipulation</p>
+        </header>
+        
+        <div class="parts-container">
+            <!-- Part 1: JavaScript Basics -->
+            <section class="part" id="part1">
+                <h2 class="part-title">
+                    <span class="part-icon">🎯</span>
+                    Part 1: JavaScript Basics
+                </h2>
+                <p>Variables, conditionals, and user input processing</p>
+                
+                <div class="input-group">
+                    <label for="user-age">Enter your age:</label>
+                    <input type="number" id="user-age" placeholder="Enter your age">
+                </div>
+                
+                <div class="input-group">
+                    <label for="user-country">Select your country:</label>
+                    <select id="user-country">
+                        <option value="">Select a country</option>
+                        <option value="US">United States</option>
+                        <option value="UK">United Kingdom</option>
+                        <option value="CA">Canada</option>
+                        <option value="AU">Australia</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                
+                <button id="check-eligibility">Check Eligibility</button>
+                
+                <div class="output" id="part1-output">
+                    <!-- Output will appear here -->
+                </div>
+            </section>
+            
+            <!-- Part 2: JavaScript Functions -->
+            <section class="part" id="part2">
+                <h2 class="part-title">
+                    <span class="part-icon">❤️</span>
+                    Part 2: JavaScript Functions
+                </h2>
+                <p>Reusable blocks of logic for calculations and formatting</p>
+                
+                <div class="input-group">
+                    <label for="price-input">Enter price:</label>
+                    <input type="number" id="price-input" placeholder="Enter price" step="0.01">
+                </div>
+                
+                <div class="input-group">
+                    <label for="tax-rate">Tax rate (%):</label>
+                    <input type="number" id="tax-rate" placeholder="Enter tax rate" value="10">
+                </div>
+                
+                <button id="calculate-total">Calculate Total</button>
+                
+                <div class="input-group">
+                    <label for="text-to-format">Text to format:</label>
+                    <input type="text" id="text-to-format" placeholder="Enter text to format">
+                </div>
+                
+                <button id="format-text">Format Text</button>
+                
+                <div class="output" id="part2-output">
+                    <!-- Output will appear here -->
+                </div>
+            </section>
+            
+            <!-- Part 3: JavaScript Loops -->
+            <section class="part" id="part3">
+                <h2 class="part-title">
+                    <span class="part-icon">🔁</span>
+                    Part 3: JavaScript Loops
+                </h2>
+                <p>Using loops to solve repetitive tasks</p>
+                
+                <div class="input-group">
+                    <label for="loop-count">Enter a number (1-20):</label>
+                    <input type="number" id="loop-count" placeholder="Enter a number" min="1" max="20" value="10">
+                </div>
+                
+                <button id="generate-numbers">Generate Number Sequence</button>
+                
+                <div class="output">
+                    <div class="loop-output" id="number-sequence">
+                        <!-- Number sequence will appear here -->
+                    </div>
+                </div>
+                
+                <button id="toggle-highlight">Toggle Highlight Even Numbers</button>
+                
+                <div class="input-group">
+                    <label for="user-list">Comma-separated list of names:</label>
+                    <input type="text" id="user-list" placeholder="e.g., John, Jane, Bob">
+                </div>
+                
+                <button id="create-user-cards">Create User Cards</button>
+                
+                <div class="output" id="user-cards-container">
+                    <!-- User cards will appear here -->
+                </div>
+            </section>
+            
+            <!-- Part 4: DOM Manipulation -->
+            <section class="part" id="part4">
+                <h2 class="part-title">
+                    <span class="part-icon">🌐</span>
+                    Part 4: DOM Manipulation
+                </h2>
+                <p>Making the page interactive with DOM manipulation</p>
+                
+                <div class="dom-element" id="dom-element-1">
+                    <h3>DOM Element 1</h3>
+                    <p>Click this element to toggle its active state.</p>
+                </div>
+                
+                <div class="dom-element" id="dom-element-2">
+                    <h3>DOM Element 2</h3>
+                    <p>This element will change when you click the button below.</p>
+                </div>
+                
+                <button id="change-content">Change Element 2 Content</button>
+                
+                <div class="input-group">
+                    <label for="new-element-text">Text for new element:</label>
+                    <input type="text" id="new-element-text" placeholder="Enter text for new element">
+                </div>
+                
+                <button id="add-element">Add New Element</button>
+                <button id="remove-last-element">Remove Last Element</button>
+                
+                <div class="output" id="dynamic-elements">
+                    <!-- Dynamic elements will appear here -->
+                </div>
+            </section>
+        </div>
+        
+        <footer>
+            <p>JavaScript Fundamentals Assignment - Mastering Variables, Functions, Loops, and DOM</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
